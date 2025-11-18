@@ -1,0 +1,13 @@
+{
+  "name": "observabilidade-app",
+  "version": "1.0.0",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "dependencies": {
+    "express": "^4.19.0",
+    "pg": "^8.12.0",
+    "prom-client": "^15.1.0"
+  }
+}
